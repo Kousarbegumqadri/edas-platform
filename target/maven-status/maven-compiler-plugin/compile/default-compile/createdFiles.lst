@@ -1,0 +1,6 @@
+com\edas\platform\AvailabilityController.class
+com\edas\platform\AllocationController.class
+com\edas\platform\ExamController.class
+com\edas\platform\EdasController.class
+com\edas\platform\EdasPlatformApplication.class
+com\edas\platform\PeriodAdjustmentController.class
